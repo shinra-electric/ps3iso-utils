@@ -8,7 +8,7 @@ macOS Arm builds of [Bucanero's](https://github.com/bucanero/ps3iso-utils) PS3 I
 - [patchps3iso](#patchps3iso)
 - [splitps3iso](#splitps3iso)
 
-**Note:** Use `--help` or `/?` as parameter to see the usage information
+**Note:** Use `--help` as parameter to see the usage information
 
 ## extractps3iso
 
