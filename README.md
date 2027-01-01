@@ -1,6 +1,7 @@
 # PS3 ISO Utilities
 
-macOS Arm builds of [Estwald's](https://github.com/Estwald) PS3 ISO utilities:
+macOS Arm builds of [Bucanero's](https://github.com/bucanero/ps3iso-utils) PS3 ISO utilities 
+<br>(Originally created by [Estwald](https://github.com/Estwald)) 
 
 - [extractps3iso](#extractps3iso)
 - [makeps3iso](#makeps3iso)
